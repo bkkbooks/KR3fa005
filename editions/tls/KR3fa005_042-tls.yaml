@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 參揔有七星觜相侵兩肩雙足三為心伐有三星足裏深玉井四星右足隂屏星兩扇井南襟軍井四星屏上吟左足下四天厠臨厠下一物天屎沉
+  hash: sha256:792fea7fc819a9c7aba1d925296a1d8dd2a8c3ea8beae91689823f17159e6f71
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:69cf06c65dc61587636aed93c22d490919a38cc99c3abc0f4b4fa59c48580850

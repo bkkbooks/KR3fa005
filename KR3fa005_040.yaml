@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 觜三星相近作參蘂觜上坐旗直指天尊卑之位九相連司怪曲立坐旗邉四鴉大近井鉞前
+  hash: sha256:021660e0b2d818d6b00791f3774d69afc597dbba310232de2ed965075f8c7a0b
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:f87dad090ed4b2d6a13e68e12663d949733cd306849f732e1be052d6b0042325

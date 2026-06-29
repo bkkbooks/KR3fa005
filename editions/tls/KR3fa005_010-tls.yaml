@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 心三星中央色最深下有積卒共十二三三相聚心下是
+  hash: sha256:53ba537361d35d304724745d7187d2cbe1699b8727954d65ec0e2f3fed9a5140
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:571a6cbf41f504bba1379104cf1bbdf074d626a07d4ce04d0e574e91bf31460d

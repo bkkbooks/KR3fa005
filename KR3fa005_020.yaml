@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 女四星如箕主嫁娶十二諸國在下陳先從越國向東論東西兩周次二秦雍州南下雙雁門代國向西一𣈆伸韓魏各一𣈆北輪楚之一國魏西屯楚城南畔獨燕軍燕西一郡是齊鄰齊北兩邑平原君欲知鄭在越下存十六黃星細區分五個離珠女上星敗瓜珠上瓠瓜生兩個各五瓠瓜明天津九個彈弓形兩星入牛河中橫四個奚仲天津上七個仲側扶箱星
+  hash: sha256:bed4f8f70db0b4efc5f385763cd3aec11a39a4042c079bf791345093b1058387
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:44eecaf4f5b0d765ce646a8745e3b1e41e7137255e434d5f41298af74890a948

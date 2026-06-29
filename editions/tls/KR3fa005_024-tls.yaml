@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 危三星不直觀先知危上五黑號人星人下三四杵臼形人上七烏號車府府上天鈎九黃晶鈎上五鵶字造父危下四星號墳墓墓下四星斜虗梁十個天錢梁下黃墓旁兩星能葢屋身著黑衣危下㝛
+  hash: sha256:b299f5d7d8101cb74289c78869c6ad4634ae35e40e1ac9843a1504be40d6e3b0
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:49da557b9ff84dba0f18e2d5bf305e8451868e58025eacb3cd6e95d698b36c59

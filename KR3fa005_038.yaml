@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/38
+seq: 38
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 畢恰似爪叉八星出附耳畢股一星光天街兩星畢背旁天節耳下八烏幢畢上橫列六諸王王下四皂天高星節下團圓九州城畢口斜對五車口車有三柱任縱橫車中五個天潢精潢畔咸池三黑星天闕一星車腳邉參旗九個參車間旗下直建九斿連斿下十三烏天園九斿天園參腳邉
+  hash: sha256:f1f3e72b4fe5303013e19e3bc9909efea421f22e2ed0770861f6483b98486d47
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:db82e7645bb6fe96c92c3c70160f771143566c2c73c40af5b8c4e96022029bce

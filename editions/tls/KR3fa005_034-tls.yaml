@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/34
+seq: 34
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 胃三星𪔂足河之次天廪胃丅斜四星天困十二如乙形河中八星名太陵陵北九個天船名陵中積尸一個星積水船中一黑精
+  hash: sha256:f8981aadb62f8230cfe4ebbffe11ec127d2d7d95815b25fcfeb59b2fc0a8a95f
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:d500fbee028871731f656e4f969d6afdfa6796b4b5780a120e16d18337a46d61

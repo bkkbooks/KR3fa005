@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/54
+seq: 54
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 翼二十二星大難識上五下五横著行中心六個恰似張更有六星在何䖏三三相連張畔附必𠰥不能分處所更請向前看野取五個黑星翼下頭欲知名字是東甌
+  hash: sha256:83e25003f615a070d6a24f28c01fe54b90578be9b71a57738c9db74c9c055e07
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:e1edca3bb5e9b372add9a5e5b31d0d2c55a30354cf48c85c3668f9f7d970f9df

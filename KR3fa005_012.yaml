@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尾九星如鈎蒼龍尾下頭五㸃號龜星尾上天江四橫是尾東一個名傅說傅說東畔一魚星龜西一室是神宫所以列在后𡚱中
+  hash: sha256:6eb967f6b07a64c2ebf17be6ca40930a4cdbb3565ca5b46f56e1718e4f575c4e
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:7714e9bf6c81c2f1d376b6f05757518e74e01e86091cfc7a8de74e58a8c0e2e3

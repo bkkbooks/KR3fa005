@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 竄亂審矣鄭樵亦稱世有數本不勝其訛此或卽其一也
+  hash: sha256:fc4aed890cce9de64ac9942bdb9ebf3db7a8a1931be5ed06b404246131f29539
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:7e6927517f3f4285baed41f058b385c9201e3e7e7e57a7e0171b383449b43f2a

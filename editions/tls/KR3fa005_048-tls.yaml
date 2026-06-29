@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/48
+seq: 48
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 柳八星曲頭垂似柳近十三星號為酒享宴大酺五星守
+  hash: sha256:b944df68774df1674d7a7c40e0c7cc71c1343e272dbff7f38ee7fbcac1906f13
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:766225d445a4f2734b1cc60d6b8cbc4fe2591ac7c8e39f8defb5902a8593ef4e

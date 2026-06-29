@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 氐四星似斗側量米天乳氐上黑一星世人不識稱無名一個招搖梗河上梗河横列三星狀帝席三黑河之西亢池六星近攝提氐下衆星騎官出騎官之衆二十七三三相連十欠一陣車氐下騎官次騎官下三車騎位天輻兩星立陳旁將軍陳裏振威霜
+  hash: sha256:975dbafe077f27c2b8da616743cba79eac7a8aef806557cfed65181724897722
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:2ed403216b493497f3a286f7fb75b31d9ad4f9ecc0fa37a4031b7fabce542558

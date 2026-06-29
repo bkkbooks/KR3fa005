@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/58
+seq: 58
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太㣲宫上元太㣲宫昭昭列象在蒼穹端門只是門之中左右執法門西東門左皂衣一謁者以次即是烏三公三黑九卿公背旁五黑諸侯卿後行四個門西王軒屏五帝內坐于中正宰臣太子并從官烏列帝後從東定郎将虎賁居左右常陳郎位居其後常陳七星不相誤郎位陳東一十五兩面宫垣十星布左右執法是其數宫外明堂布政宫三個靈臺侯雲雨少微四星西南隅長垣䨥䨥㣲西居北門西外接三台與垣相對無兵災
+  hash: sha256:14b0390ded412762018ec024afca43a35cde08968769e10c3cf5f1ff14c8043c
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:8aabfc75c69798a87285950e692478752e951d3d024eb88a48e0bee49691f54b

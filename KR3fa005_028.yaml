@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 壁兩星下頭是霹靂霹靂五星橫著行雲雨次之曰四方壁上天廄十圓黃鈇鑕五星羽林旁
+  hash: sha256:6860de900714f9c616dbb667b89f8e2e7eb9ce0f2b5b4eaac53d6aaf446baff4
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:420d6c16e458f59243295fbc885e742019aab0594173552565d2d2b1b11ba9ad

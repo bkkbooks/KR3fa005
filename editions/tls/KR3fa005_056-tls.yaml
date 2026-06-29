@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/56
+seq: 56
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 軫四星似張翼相近中央一個長沙子左轄右轄附兩星軍門兩黃近翼是門下四個土司空門東七烏青丘子青丘之下名噐府器府之星三十二以上便為太㣲宫黃道向上看取是
+  hash: sha256:b4e01497cb0fa83470f9060c76d3781af1c4a99bca78caebb69781f52d306fc2
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:2dd5e7f196b02a72da842594a8624280d5d93745ce4dd67656e4b3935b562ac3

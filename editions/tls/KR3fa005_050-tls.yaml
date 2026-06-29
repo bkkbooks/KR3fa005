@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/50
+seq: 50
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星七星如鈎柳下生星上十七軒轅形軒轅東頭四內平平下三個名天相相下稷星横五靈
+  hash: sha256:e376d2087bdd31177b1fcfcebb25b13e18eacad91c9f7e87ccdd63e40ede4168
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:d780598e0b3a6c421c07852142daeb8bee5e4bb373686d3ae368f4b1df54bae0

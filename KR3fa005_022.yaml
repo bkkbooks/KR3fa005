@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/22
+seq: 22
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 虛上下各一如連珠命祿危非虗上呈虗危之下哭泣星哭泣雙𩀱下壘城天壘團圓十三星敗臼四星城下橫臼西三個離瑜明
+  hash: sha256:739f8f455f6ca123b585efa5035ed6813e5ba9f4fc77d8bc952e3b4d8c84a256
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:4565fd698a13a5113002196c6e280ed8e5aba33e5d4205286cff2ead8eb85b76

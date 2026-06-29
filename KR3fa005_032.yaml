@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 婁三星不勻近一頭左更右更烏夾婁天倉六個婁下頭天庾三星倉東腳婁上十二將軍侯
+  hash: sha256:3c49e5eea56c0f9c27b5a8968df6e663a0b71c128e9600aa1637dc1953df29c1
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:53a170546b6c987ba824751acac5a423bf0f34dbec31d1e9f49cb437d04e7d06

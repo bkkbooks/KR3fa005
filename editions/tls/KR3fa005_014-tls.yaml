@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/14
+seq: 14
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 箕四星形狀如簸箕箕下三星名木杵箕前一黑是糠皮
+  hash: sha256:64976bd4d547b30446debb25b50961238b164bcfc1831de46ff7e759d3b143a3
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:9f29cd2c350729c63d7afb12d240a41036207a4b3954f561d51743ae1a0b0624

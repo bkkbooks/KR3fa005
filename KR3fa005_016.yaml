@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 北方斗六星其狀似北斗魁上建星三相對天辨建上三三九斗下圓安十四星雖然名鱉貫索形天雞建背𩀱黑星天籥柄前八黃精狗國四方雞下生天淵十星鱉東邉更有兩狗斗魁前農家丈人狗下眠天淵十黃狗色𤣥
+  hash: sha256:cbfbbf6b12d4238b5ac1b214d89b89284635ba3eaea56397367a8569f1c6b60c
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:88fd497daff615e8b4b132e6428a8df312ca0a25a2e477e58ac4f9b533197f34

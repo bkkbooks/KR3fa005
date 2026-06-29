@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa005/tls/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 張六星似軫在星旁張下只是有天廟十四之星册四方長垣少微雖向上星數𣣱在太微旁天尊一星直上黃
+  hash: sha256:f735ab20112e42447f1da7986235050da2a2f64444e01caf18e9a7428a443fd5
+metadata:
+  title: 步天歌
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa005.xml
+hash: sha256:77bd11dc0e5d6f2194893a0c617a8d87eb25b180cd822c1ee3b47e290f7278bf
