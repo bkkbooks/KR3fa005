@@ -7,15 +7,11 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_10_dup14, _xml_error: duplicate-id, _xml_original_id: KX_10}
   - {type: 'tls:seg', offset: 3, content: '', id: KR3fa005_tls_001-p15.s11}
   - {type: line-break, offset: 3, content: '', id: KX_11_dup15, _xml_error: duplicate-id, _xml_original_id: KX_11}
-  - {type: substitution, offset: 9, original: 鞵, replacement: 鞋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1473}}
-  - {type: substitution, offset: 14, original: 遶, replacement: 繞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0849}}
-  - {type: substitution, offset: 15, original: 鞵, replacement: 鞋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1473}}
   - {type: 'tls:seg', offset: 23, content: '', id: KR3fa005_tls_001-p15.s12}
   - {type: line-break, offset: 23, content: '', id: KX_12_dup15, _xml_error: duplicate-id, _xml_original_id: KX_12}
-  - {type: substitution, offset: 23, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4506}}
   - {type: 'tls:seg', offset: 43, content: '', id: KR3fa005_tls_001-p15.s13}
   - {type: line-break, offset: 43, content: '', id: KX_13_dup12, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 63, content: '', id: KR3fa005_tls_001-p15.s14}
   - {type: line-break, offset: 63, content: '', id: KX_14_dup9, _xml_error: duplicate-id, _xml_original_id: KX_14}
   back: []
-hash: sha256:55a7aaa02ef00db50126bc11155c1d3fe231628b5012cdad059c5dad51065ce4
+hash: sha256:c296860f3ed3047af7a3e9d6f228b8a613e980ce5122b43d58ab2a57edd42a07

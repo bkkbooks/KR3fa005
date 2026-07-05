@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 鬼四星册方似木匱中央白者積尸氣鬼上四星是爟位天狗七星鬼下是外厨六間柳星次天社六個弧東倚社東一星是天紀
-  hash: sha256:bf7585b1963dee69273b41106bb4af8f34a4c9a185c8f37f775a2adda0ec67d6
+  text: 鬼四星册方似木櫃中央白者積尸氣鬼上四星是爟位天狗七星鬼下是外厨六間柳星次天社六個弧東倚社東一星是天紀
+  hash: sha256:976f3d46a0080dd0fa83a3e9d0d152d28ac4878a5b28d9114d1935cc3cf393ff
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:df877bdbcfc54b2384a63d2699cbcc882bbef4edcbefadacb3ada464eaf2d7e0
+hash: sha256:006a823a0ef292a70cbd4e3b0e16f6e9f90609bb221a7252cf4e44bee3d53bcb
