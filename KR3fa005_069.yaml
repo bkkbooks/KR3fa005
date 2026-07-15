@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 竄亂審矣鄭樵亦稱世有數本不勝其訛此或卽其一也
-  hash: sha256:fc4aed890cce9de64ac9942bdb9ebf3db7a8a1931be5ed06b404246131f29539
+  text: 竄亂審矣鄭樵亦稱世有數本不勝其訛此或即其一也
+  hash: sha256:e6d0170cc2390563414437d50b83706918e98c000d51fa70804dfe4b18d53569
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:7e6927517f3f4285baed41f058b385c9201e3e7e7e57a7e0171b383449b43f2a
+hash: sha256:8c04349789b26bf09633f864dccfb63de06a729de780278b25b515dda8eec0c0

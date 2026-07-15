@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 北方斗六星其狀似北斗魁上建星三相對天弁建上三三九斗下圓安十四星雖然名鼈貫索形天雞建背𩀱黑星天籥柄前八黃精狗國四方雞下生天淵十星鼈東邉更有兩狗斗魁前農家丈人狗下眠天淵十黃狗色𤣥
-  hash: sha256:eda3fff8e42f15b107c6ddaf968e676ce6ed331c3b997c83826e585fb704525f
+  text: 北方斗六星其狀似北斗魁上建星三相對天辨建上三三九斗下圓安十四星雖然名鱉貫索形天雞建背雙黑星天籥柄前八黃精狗國四方雞下生天淵十星鱉東邉更有兩狗斗魁前農家丈人狗下眠天淵十黃狗色玄
+  hash: sha256:9b53133ae93a8e3d5c8d30583dbb47fecebfc7d6116141dc5d9c4de9b3d3bc51
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:ab25407a37d2e330edcaad755e351ed55718783e93978529a1fd50554948a9f5
+hash: sha256:b1bf1f712805a0e8894a4ef3c107b5b7a804340d248ec5da13f11bf2edab2a5f

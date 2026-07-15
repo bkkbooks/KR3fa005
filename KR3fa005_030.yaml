@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 西方奎腰細頭尖似破鞵一十六星遶鞵生外屏七烏奎下横屏下七星天溷明司空左畔土之精奎上一宿軍南門河中六個閣道形附路一星道旁明五個吐花王良星良星近上一策名
-  hash: sha256:ece7728df04eb5688ce8af3c233b763331baee949c08c288b5d84ce93903da07
+  text: 西方奎腰細頭尖似破鞋一十六星繞鞋生外屏七烏奎下橫屏下七星天溷明司空左畔土之精奎上一宿軍南門河中六個閣道形附路一星道旁明五個吐花王良星良星近上一策名
+  hash: sha256:b478ca797addb3af5bd4a62007fda40a0d56581486d3e57539e503cbfba9afb9
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:cd0434ff63714f20e9832b54a7a81ec6efb3280de1377f2b81cd9d949b887286
+hash: sha256:ff2daa9f5117ab9798e717c96a7876786e35dc20855af6e5e34f43f483c2a4a3

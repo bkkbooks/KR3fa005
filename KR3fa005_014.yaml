@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 箕四星形狀如簸箕箕下三星名木杵箕前一黑是糠皮
-  hash: sha256:64976bd4d547b30446debb25b50961238b164bcfc1831de46ff7e759d3b143a3
+  text: 箕四星形狀如簸箕箕下三星名木杵箕前一黑是粳皮
+  hash: sha256:290703549fe187d4d951e64690a9e02309d662e46fcc0a7ab979a9d34c61c71d
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:9f29cd2c350729c63d7afb12d240a41036207a4b3954f561d51743ae1a0b0624
+hash: sha256:d9d27eda8245d87e8f0957427e4d7ddd941d81428d1dd240634faa9b5c7462a0

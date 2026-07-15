@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 亢四星恰似彎弓狀大角一星直上明折威七子亢下横大角左右攝提星三相似如𪔂形折威下左頓頑星兩箇斜安黃色精頑下二星號陽門色若頓頑直下蹲
-  hash: sha256:1653939335e3430e2e3b078e20d47c034b35222e3c66aaf837624e783ebe9e1f
+  text: 亢四星恰似彎弓狀大角一星直上明折威七子亢下橫大角左右攝提星三相似如鼎形折威下左頓頑星兩箇斜安黃色精頑下二星號陽門色若頓頑直下蹲
+  hash: sha256:d8b78c7335b40a04cd75bbbecc229966fe13e867f1d8be50f5068e13af210a98
 metadata:
   title: 步天歌
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa005.xml
-hash: sha256:8ecc5ceddbe0754450d40a8052987174e3e6601d53e436acb86b77c7f268409f
+hash: sha256:4b7a4a9ab4617d0bb9ca18c00a66ebcc32ed6edff19d64bc70b52845ab33ff4d

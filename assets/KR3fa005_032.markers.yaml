@@ -9,5 +9,6 @@ markers:
   - {type: line-break, offset: 1, content: '', id: KX_11_dup16, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 21, content: '', id: KR3fa005_tls_001-p16.s12}
   - {type: line-break, offset: 21, content: '', id: KX_12_dup16, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 28, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20810}}
   back: []
-hash: sha256:ef7e05cf7ad23079e156df2b731f3227bbd089d34c81185a424a98e9656ff97b
+hash: sha256:3321c078b3238ced2d49e68bfdd442d64fccf970d99d7be4f225596a8f04067f
